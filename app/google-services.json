@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "819371770072",
+    "firebase_url": "https://alinamap-1ff5b-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "alinamap-1ff5b",
+    "storage_bucket": "alinamap-1ff5b.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:819371770072:android:09741afbd65acb369f57ad",
+        "android_client_info": {
+          "package_name": "com.com.map"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCkcsldZrqC3huOBHOXpORvXt2VH3e-RYk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
